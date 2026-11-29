@@ -13,7 +13,7 @@ GMENU is a small DOS menu program (about 45 KB). It lists the game folders in a 
 | `GMENU.BAT` | Starts the menu. The game directory is set here. |
 | `GMENUPRG.EXE` | The compiled menu program. |
 | `GMEDIT.EXE` | Creates or edits a game's `METADATA.INI` with a form (Ctrl+E in the menu, see [Editing METADATA.INI](#editing-metadataini)). |
-| `SOURCE/` | Source code (C++, Open Watcom, 16-bit DOS), in layers (see [Structure](#structure)): `main_gmenu.cpp` and `main_gmedit.cpp` are the two programs' entries. |
+| `SOURCE/` | Source code (C++, Open Watcom, 16-bit DOS), in layers (see [Structure](#structure)): `main_gmenuprg.cpp` and `main_gmedit.cpp` are the entries of `GMENUPRG.EXE` and `GMEDIT.EXE`. |
 | `SOURCE/build.sh` | Build script (macOS / Linux). |
 | `SOURCE/test/` | Screen tests that run the program in DOSBox (see [Tests](#tests)). |
 | `gmenu.ini` | Build settings: `collect_dir` is the default game directory compiled into the program. |
@@ -221,7 +221,7 @@ python3 SOURCE/test/run.py help sort_year   # some cases
 python3 SOURCE/test/run.py --update     # accept the current results as expected
 ```
 
-A failed case writes its result to `expected/<case>.got`. `.woodpecker.yaml` runs the checks (the code style, the layers, the unit tests), the build and the screen tests in Woodpecker CI, with the commands of the [dos-tools](https://git.teletypegames.org/build/dos-tools) builder image.
+A failed case writes its result to `expected/<case>.got`. `.woodpecker.yaml` runs the code style, the unit tests on the host and the build in Woodpecker CI, with the fixed commands of the [dos-tools](https://git.teletypegames.org/build/dos-tools) builder image (each program from its `main_<name>.cpp` and the other sources; the default game directory is `\COLLECT`). It runs no script of this repo: `build.sh`, the layer check and the screen tests are for local runs.
 
 ## Releases
 

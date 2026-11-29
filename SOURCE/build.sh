@@ -31,7 +31,7 @@ COLLECT_C=$(printf '%s' "$COLLECT_DIR" | sed 's/\\/\\\\/g')
 
 LIB="lib/core/str.cpp lib/core/ini.cpp lib/core/text.cpp
      lib/platform/file_system.cpp lib/platform/dos/dos_text_output.cpp
-     lib/platform/dos/dos_file_system.cpp lib/platform/dos/dos_screen.cpp lib/platform/dos/bios_keyboard.cpp
+     lib/platform/watcom/dos_file_system.cpp lib/platform/dos/dos_screen.cpp lib/platform/dos/bios_keyboard.cpp
      lib/platform/dos/dos_speaker.cpp lib/ui/canvas.cpp lib/testing/scripted_keyboard.cpp lib/testing/screen_dump.cpp"
 MENU="lib/ui/list_cursor.cpp
       lib/platform/dos/int33_mouse.cpp lib/platform/dos/bios_clock.cpp lib/platform/dos/dos_idle.cpp
@@ -54,9 +54,9 @@ EDIT=$(echo $EDIT)
 
 CFLAGS="-0 -ml -os -s -ei -zm -we -zq -bt=dos -i=$WATCOM/h $DEFS"
 compile wpp "$CFLAGS" $LIB $(echo $MENU $EDIT | tr ' ' '\n' | sort -u) main_gmedit.cpp
-compile wpp "$CFLAGS -dCOLLECT=\"$COLLECT_C\"" main_gmenu.cpp
+compile wpp "$CFLAGS -dCOLLECT=\"$COLLECT_C\"" main_gmenuprg.cpp
 LINK="system dos option quiet option eliminate option stack=4096"
-wlink $LINK name "$OUT/GMENUPRG.EXE" file "$(objs $LIB $MENU main_gmenu.cpp)"
+wlink $LINK name "$OUT/GMENUPRG.EXE" file "$(objs $LIB $MENU main_gmenuprg.cpp)"
 wlink $LINK name "$OUT/GMEDIT.EXE" file "$(objs $LIB $EDIT main_gmedit.cpp)"
 rm -f "$OBJ"/*.obj
 ls -l "$OUT/GMENUPRG.EXE" "$OUT/GMEDIT.EXE"

@@ -9,10 +9,10 @@
 
 #include "app/gmedit.h"
 #include "lib/platform/dos/bios_keyboard.h"
-#include "lib/platform/dos/dos_file_system.h"
 #include "lib/platform/dos/dos_screen.h"
 #include "lib/platform/dos/dos_speaker.h"
 #include "lib/platform/dos/dos_text_output.h"
+#include "lib/platform/watcom/dos_file_system.h"
 #include "lib/testing/scripted_keyboard.h"
 #include "lib/testing/screen_dump.h"
 #include "model/locations.h"
