@@ -2,9 +2,9 @@
 
 #include "frame.h"
 #include "game_list_view.h"
-#include "../lib/core/str.h"
-#include "../lib/ui/canvas.h"
-#include "../lib/ui/list_cursor.h"
+#include "../lib/doslib/core/str.h"
+#include "../lib/doslib/ui/canvas.h"
+#include "../lib/doslib/ui/list_cursor.h"
 #include "../model/game_library.h"
 #include "../model/locations.h"
 #include "../model/session.h"

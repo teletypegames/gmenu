@@ -1,7 +1,7 @@
 #include <string.h>
 
 #include "recent_list.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/str.h"
 
 void RecentList::add( const char *folder ) {
   int i;

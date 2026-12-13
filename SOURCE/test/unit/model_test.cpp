@@ -1,7 +1,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-#include "../../lib/testing/host/minitest.h"
+#include "../../lib/doslib/testing/host/minitest.h"
 #include "../../model/executable_list.h"
 #include "../../model/filter_criteria.h"
 #include "../../model/game_library.h"

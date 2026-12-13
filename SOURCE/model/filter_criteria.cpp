@@ -2,7 +2,7 @@
 
 #include "filter_criteria.h"
 #include "game.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/str.h"
 
 bool FilterCriteria::filtersActive() const {
   return genre[0] || year[0] || players[0] || favoritesOnly || noMetadataOnly;

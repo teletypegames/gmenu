@@ -3,7 +3,7 @@
 #include "game.h"
 #include "launch_command.h"
 #include "locations.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/str.h"
 
 bool commandRuns( const char *command, const char *file ) {
   for ( ;; ) {

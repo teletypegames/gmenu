@@ -1,7 +1,7 @@
 #include <string.h>
 
 #include "launch_service.h"
-#include "../lib/platform/clock.h"
+#include "../lib/doslib/platform/clock.h"
 #include "../model/file_list.h"
 #include "../model/game_library.h"
 #include "../model/launch_command.h"

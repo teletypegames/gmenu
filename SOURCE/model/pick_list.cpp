@@ -1,7 +1,7 @@
 #include <string.h>
 
 #include "pick_list.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/str.h"
 
 void PickList::clear() {
   count = 0;

@@ -1,7 +1,7 @@
 #include <string.h>
 
 #include "game.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/str.h"
 
 const char *Game::field( int f ) const {
   const char *s = record;

@@ -1,7 +1,7 @@
 #include <string.h>
 
-#include "../../lib/testing/host/fake_clock.h"
-#include "../../lib/testing/host/minitest.h"
+#include "../../lib/doslib/testing/host/fake_clock.h"
+#include "../../lib/doslib/testing/host/minitest.h"
 #include "../../model/game_library.h"
 #include "../../model/metadata.h"
 #include "../../model/pick_list.h"

@@ -2,8 +2,8 @@
 #include <string.h>
 
 #include "game_library.h"
-#include "../lib/core/sort.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/sort.h"
+#include "../lib/doslib/core/str.h"
 
 const char *sortOrderName( int order ) {
   static const char *const names[SortOrderCount] = { "title", "year", "genre", "most played" };

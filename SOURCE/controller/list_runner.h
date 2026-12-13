@@ -7,7 +7,7 @@
 #ifndef GMENU_CONTROLLER_LIST_RUNNER_H
 #define GMENU_CONTROLLER_LIST_RUNNER_H
 
-#include "../lib/ui/list_cursor.h"
+#include "../lib/doslib/ui/list_cursor.h"
 
 class MenuInput;
 

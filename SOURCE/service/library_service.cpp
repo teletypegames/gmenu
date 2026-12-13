@@ -1,8 +1,8 @@
 #include <string.h>
 
 #include "library_service.h"
-#include "../lib/core/str.h"
-#include "../lib/platform/clock.h"
+#include "../lib/doslib/core/str.h"
+#include "../lib/doslib/platform/clock.h"
 #include "../model/game_library.h"
 #include "../model/session.h"
 #include "../model/visible_games.h"

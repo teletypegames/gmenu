@@ -1,7 +1,7 @@
 #include <string.h>
 
 #include "sel_file_repository.h"
-#include "../../lib/platform/file_system.h"
+#include "../../lib/doslib/platform/file_system.h"
 #include "../../model/locations.h"
 #include "../../model/session.h"
 #include "../../model/sort_order.h"

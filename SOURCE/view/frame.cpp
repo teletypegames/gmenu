@@ -1,7 +1,7 @@
 #include "frame.h"
-#include "../lib/platform/mouse.h"
-#include "../lib/ui/canvas.h"
-#include "../lib/ui/list_cursor.h"
+#include "../lib/doslib/platform/mouse.h"
+#include "../lib/doslib/ui/canvas.h"
+#include "../lib/doslib/ui/list_cursor.h"
 
 enum { Cols = Canvas::Cols, Rows = Canvas::Rows, FooterRow = 24 };
 static const unsigned char AttrBar = 0x70;

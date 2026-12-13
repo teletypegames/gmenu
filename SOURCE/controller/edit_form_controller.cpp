@@ -1,9 +1,9 @@
 #include <string.h>
 
 #include "edit_form_controller.h"
-#include "../lib/platform/keyboard.h"
-#include "../lib/platform/speaker.h"
-#include "../lib/ui/keys.h"
+#include "../lib/doslib/platform/keyboard.h"
+#include "../lib/doslib/platform/speaker.h"
+#include "../lib/doslib/ui/keys.h"
 #include "../model/metadata_form.h"
 #include "../service/metadata_edit_service.h"
 

@@ -1,8 +1,8 @@
 #include "frame.h"
 #include "layout.h"
 #include "picker_view.h"
-#include "../lib/ui/canvas.h"
-#include "../lib/ui/list_cursor.h"
+#include "../lib/doslib/ui/canvas.h"
+#include "../lib/doslib/ui/list_cursor.h"
 #include "../model/pick_list.h"
 
 static const char Keys[] = "~\x18\x19~ Move  ~Enter~ Select  ~A-Z~ Jump  ~Esc~ Cancel";

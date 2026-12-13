@@ -1,7 +1,7 @@
 #include "list_runner.h"
 #include "menu_input.h"
-#include "../lib/core/str.h"
-#include "../lib/ui/keys.h"
+#include "../lib/doslib/core/str.h"
+#include "../lib/doslib/ui/keys.h"
 
 enum { HeaderRow = 0, FooterRow = 24 };
 

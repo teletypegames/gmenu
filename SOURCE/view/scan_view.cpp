@@ -1,6 +1,6 @@
 #include "frame.h"
 #include "scan_view.h"
-#include "../lib/ui/canvas.h"
+#include "../lib/doslib/ui/canvas.h"
 
 enum { Top = 10, Left = 18, Right = 61 };
 

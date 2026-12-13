@@ -1,7 +1,7 @@
 #include <stddef.h>
 
 #include "metadata_edit_service.h"
-#include "../lib/core/text.h"
+#include "../lib/doslib/core/text.h"
 
 MetadataEditService::MetadataEditService( MetadataRepository &files, MetadataForm &form, const char *folder, char *raw,
                                           char *out )

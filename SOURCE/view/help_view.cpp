@@ -3,7 +3,7 @@
 #include "frame.h"
 #include "help_view.h"
 #include "layout.h"
-#include "../lib/ui/canvas.h"
+#include "../lib/doslib/ui/canvas.h"
 
 enum { KeyCapWidth = 16 };
 static const unsigned char AttrFrame = 0x13;

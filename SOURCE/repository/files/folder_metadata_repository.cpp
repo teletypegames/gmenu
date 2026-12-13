@@ -1,8 +1,8 @@
 #include <string.h>
 
 #include "folder_metadata_repository.h"
-#include "../../lib/core/str.h"
-#include "../../lib/platform/file_system.h"
+#include "../../lib/doslib/core/str.h"
+#include "../../lib/doslib/platform/file_system.h"
 #include "../../model/executable_list.h"
 #include "../../model/limits.h"
 

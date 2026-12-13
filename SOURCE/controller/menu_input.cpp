@@ -1,9 +1,9 @@
 #include "menu_input.h"
-#include "../lib/platform/clock.h"
-#include "../lib/platform/idle.h"
-#include "../lib/platform/keyboard.h"
-#include "../lib/platform/mouse.h"
-#include "../lib/ui/keys.h"
+#include "../lib/doslib/platform/clock.h"
+#include "../lib/doslib/platform/idle.h"
+#include "../lib/doslib/platform/keyboard.h"
+#include "../lib/doslib/platform/mouse.h"
+#include "../lib/doslib/ui/keys.h"
 
 MenuInput::MenuInput( Keyboard &keyboard, Mouse &mouse, Idle &idle, Clock &clock )
   : keyboard_( keyboard ), mouse_( mouse ), idle_( idle ), clock_( clock ), row_( 0 ), col_( 0 ), buttons_( 0 ),

@@ -1,6 +1,6 @@
 #include "folder_files_repository.h"
-#include "../../lib/core/str.h"
-#include "../../lib/platform/file_system.h"
+#include "../../lib/doslib/core/str.h"
+#include "../../lib/doslib/platform/file_system.h"
 #include "../../model/file_list.h"
 #include "../../model/locations.h"
 

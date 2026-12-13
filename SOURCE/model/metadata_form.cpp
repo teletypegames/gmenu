@@ -2,9 +2,9 @@
 
 #include "executable_list.h"
 #include "metadata_form.h"
-#include "../lib/core/ini.h"
-#include "../lib/core/str.h"
-#include "../lib/core/text.h"
+#include "../lib/doslib/core/ini.h"
+#include "../lib/doslib/core/str.h"
+#include "../lib/doslib/core/text.h"
 
 static const char *const Keys[FormFieldCount] = { "NAME",        "GENRE", "YEAR", "PLAYERS",
                                                   "DESCRIPTION", "RUN",   "ARGS", "SETUP" };

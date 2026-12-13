@@ -5,7 +5,8 @@
 # test/run.py) into build/.
 set -e
 cd "$(dirname "$0")"
-. lib/tools/watcom.sh
+. lib/doslib/doslib.sh
+. "$DOSLIB_WATCOM_SH"
 
 OBJ=build
 OUT=..
@@ -29,12 +30,12 @@ case $COLLECT_DIR in
 esac
 COLLECT_C=$(printf '%s' "$COLLECT_DIR" | sed 's/\\/\\\\/g')
 
-LIB="lib/core/str.cpp lib/core/ini.cpp lib/core/text.cpp
-     lib/platform/file_system.cpp lib/platform/dos/dos_text_output.cpp
-     lib/platform/watcom/dos_file_system.cpp lib/platform/dos/dos_screen.cpp lib/platform/dos/bios_keyboard.cpp
-     lib/platform/dos/dos_speaker.cpp lib/ui/canvas.cpp lib/testing/scripted_keyboard.cpp lib/testing/screen_dump.cpp"
-MENU="lib/ui/list_cursor.cpp
-      lib/platform/dos/int33_mouse.cpp lib/platform/dos/bios_clock.cpp lib/platform/dos/dos_idle.cpp
+LIB="$DOSLIB/core/str.cpp $DOSLIB/core/ini.cpp $DOSLIB/core/text.cpp
+     $DOSLIB/platform/file_system.cpp $DOSLIB/platform/dos/dos_text_output.cpp
+     $DOSLIB/platform/watcom/dos_file_system.cpp $DOSLIB/platform/dos/dos_screen.cpp $DOSLIB/platform/dos/bios_keyboard.cpp
+     $DOSLIB/platform/dos/dos_speaker.cpp $DOSLIB/ui/canvas.cpp $DOSLIB/testing/scripted_keyboard.cpp $DOSLIB/testing/screen_dump.cpp"
+MENU="$DOSLIB/ui/list_cursor.cpp
+      $DOSLIB/platform/dos/int33_mouse.cpp $DOSLIB/platform/dos/bios_clock.cpp $DOSLIB/platform/dos/dos_idle.cpp
       model/game.cpp model/game_library.cpp model/filter_criteria.cpp model/recent_list.cpp model/visible_games.cpp
       model/metadata.cpp model/locations.cpp model/launch_command.cpp model/pick_list.cpp model/file_list.cpp
       repository/files/index_file.cpp repository/files/folder_game_repository.cpp repository/files/fav_file_repository.cpp

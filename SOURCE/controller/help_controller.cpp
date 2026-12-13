@@ -1,6 +1,6 @@
 #include "help_controller.h"
 #include "menu_input.h"
-#include "../lib/ui/keys.h"
+#include "../lib/doslib/ui/keys.h"
 #include "../view/help_view.h"
 #include "../view/layout.h"
 

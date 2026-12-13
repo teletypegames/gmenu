@@ -1,7 +1,7 @@
 #include <string.h>
 
 #include "locations.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/str.h"
 
 void Locations::setProgDir( const char *argv0 ) {
   const char *slash = strrchr( argv0, '\\' );

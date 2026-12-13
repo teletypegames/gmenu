@@ -1,8 +1,8 @@
 #include <string.h>
 
 #include "file_list.h"
-#include "../lib/core/sort.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/sort.h"
+#include "../lib/doslib/core/str.h"
 
 void FileList::clear() {
   count = 0;

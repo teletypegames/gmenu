@@ -1,7 +1,7 @@
 #include <stddef.h>
 
 #include "edit_form_view.h"
-#include "../lib/ui/canvas.h"
+#include "../lib/doslib/ui/canvas.h"
 #include "../model/executable_list.h"
 #include "../model/metadata_form.h"
 

@@ -1,5 +1,5 @@
 #include "bat_launcher_repository.h"
-#include "../../lib/platform/file_system.h"
+#include "../../lib/doslib/platform/file_system.h"
 #include "../../model/locations.h"
 
 BatLauncherRepository::BatLauncherRepository( FileSystem &fs, const Locations &where ) : fs_( fs ), where_( where ) {}

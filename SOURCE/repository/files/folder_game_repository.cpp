@@ -1,10 +1,10 @@
 #include <string.h>
 
 #include "folder_game_repository.h"
-#include "../../lib/core/progress.h"
-#include "../../lib/core/str.h"
-#include "../../lib/core/text.h"
-#include "../../lib/platform/file_system.h"
+#include "../../lib/doslib/core/progress.h"
+#include "../../lib/doslib/core/str.h"
+#include "../../lib/doslib/core/text.h"
+#include "../../lib/doslib/platform/file_system.h"
 #include "../../model/game_library.h"
 #include "../../model/locations.h"
 

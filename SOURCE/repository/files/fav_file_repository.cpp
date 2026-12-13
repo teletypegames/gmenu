@@ -1,7 +1,7 @@
 #include <string.h>
 
 #include "fav_file_repository.h"
-#include "../../lib/platform/file_system.h"
+#include "../../lib/doslib/platform/file_system.h"
 #include "../../model/game_library.h"
 #include "../../model/locations.h"
 

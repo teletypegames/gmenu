@@ -1,8 +1,8 @@
 #include <string.h>
 
 #include "picker_service.h"
-#include "../lib/core/sort.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/sort.h"
+#include "../lib/doslib/core/str.h"
 #include "../model/filter_criteria.h"
 #include "../model/game_library.h"
 #include "../model/pick_list.h"

@@ -6,7 +6,7 @@
 #ifndef GMENU_VIEW_SCAN_VIEW_H
 #define GMENU_VIEW_SCAN_VIEW_H
 
-#include "../lib/core/progress.h"
+#include "../lib/doslib/core/progress.h"
 
 class Frame;
 

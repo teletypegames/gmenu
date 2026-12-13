@@ -3,8 +3,8 @@
 #include "game.h"
 #include "game_library.h"
 #include "metadata.h"
-#include "../lib/core/ini.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/ini.h"
+#include "../lib/doslib/core/str.h"
 
 static const char *const Keys[] = { "NAME", "GENRE", "YEAR", "PLAYERS", "DESCRIPTION", "RUN", "SETUP", "ARGS" };
 static const int Limits[] = { MaxName, MaxGenre, MaxYear, MaxPlayers, MaxDesc, MaxCommand, MaxCommand, MaxCommand };

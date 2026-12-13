@@ -1,7 +1,7 @@
 #include <string.h>
 
 #include "index_file.h"
-#include "../../lib/platform/file_system.h"
+#include "../../lib/doslib/platform/file_system.h"
 #include "../../model/game_library.h"
 
 static const unsigned char Version = 2;

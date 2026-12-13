@@ -1,7 +1,7 @@
 #include <string.h>
 
 #include "picker_controller.h"
-#include "../lib/platform/speaker.h"
+#include "../lib/doslib/platform/speaker.h"
 #include "../model/session.h"
 #include "../model/visible_games.h"
 #include "../service/library_service.h"
